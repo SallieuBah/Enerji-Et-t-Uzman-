@@ -1,0 +1,11 @@
+*.xlsx
+*.xls
+.DS_Store
+__pycache__/
+video/*.mp4
+video/*.wav
+video/*.mp3
+video/*.png
+video/*.jpg
+video/*.pdf
+data/private/
